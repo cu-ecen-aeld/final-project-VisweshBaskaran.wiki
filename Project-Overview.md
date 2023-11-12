@@ -38,11 +38,11 @@ Buildroot will be the build system used for this project.
 
 # Previously Discussed Content(https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#previously-discussed-content)
 
-# New Content(https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#new-content)
+# New Content (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#new-content)
 
-# Shared Material(https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#shared-material)
+# Shared Material (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#shared-material)
 
-# Source Code Organization(https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#source-code-organization)
+# Source Code Organization (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#source-code-organization)
 
 
 
