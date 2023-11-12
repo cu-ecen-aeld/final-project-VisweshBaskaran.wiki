@@ -1,4 +1,4 @@
-# Raspberry Pi Weather Station with Buildroot
+# Weather Station using Raspberry Pi 
 
 # [Overview](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#overview)
 
@@ -6,19 +6,42 @@
 
 * The BME280 sensor will measure temperature, humidity, and barometric pressure. I2C protocol to be used for communication with the Raspberry Pi. For the MQ135 sensor, which is responsible for assessing air quality will use SPI protocol. The MCP3008 analog-to-digital converter (ADC), will be used to convert the analog data outputted by MQ135 into digital data that can be processed by the Raspberry Pi 3.
 
-* A Python script is developed to read data from both sensors for data acquisition at regular intervals. The to-be-developed system will continuously transmit sensor values to a client using Socket communication
-
-
-
-
-
-
-Buildroot is configured to enable networking capabilities on the Raspberry Pi.
+* A Python script is developed to read data from both sensors for data acquisition at regular intervals. The to-be-developed system will continuously transmit sensor values to a client using Socket communication. Buildroot is configured to enable networking capabilities on the Raspberry Pi.
 The weather station transmits real-time sensor data to a host machine via a Socket communication protocol.
 Data is sent in a structured format, allowing for seamless analysis and visualization on the host machine.
 
 # [Project-Motivation](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#project-motivation)
 
+By developing a Raspberry Pi-based prototype I aim to achieve key learning objectives:
+
+* Buildroot Proficiency: Gain hands-on experience with Buildroot for configuring and customizing the operating system on Raspberry Pi.
+* Sensor Integration: Interface with BME280 and MQ135 sensors, navigating I2C and SPI protocols providing practical experience in sensor integration and data acquisition.
+* Socket Communication: Implement real-time Socket communication between the Raspberry Pi and a host machine. 
+
 # [Block-Diagram](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#block-diagram)
+
+# Targeted Build System
+
+Buildroot will be the build system used for this project.
+
+# Hardware Platform
+
+1 x Rasberry PI 3 to be procured from the department
+1 x BME280 Sensor to be sourced by myself 
+1 x MQ135 Sensor to be sourced by myself  
+
+# Open Source Projects Used
+* [BME280 Driver](https://github.com/boschsensortec/BME280_driver
+* [MQ135 Driver](https://github.com/rubfi/MQ135/tree/master
+* [Blog page on interfacing MQ135 with RPi using MCP3008](https://www.hackster.io/kutluhan-aktar/raspberry-pi-adjustable-air-quality-detector-running-on-gui-b7fb75))
+# Previously Discussed Content
+
+# New Content
+
+# Shared Material
+
+# Source Code Organization
+
+
 
 
