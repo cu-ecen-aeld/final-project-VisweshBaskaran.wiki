@@ -20,29 +20,31 @@ By developing a Raspberry Pi-based prototype I aim to achieve key learning objec
 
 # [Block-Diagram](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#block-diagram)
 
-# Targeted Build System(https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#targeted-build-system)
+# 
+
+# [Targeted Build System](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#targeted-build-system))
 
 Buildroot will be the build system used for this project.
 
-# Hardware Platform(https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#hardware-platform)
+# [Hardware Platform](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#hardware-platform)
 
 1 x Rasberry PI 3 to be procured from the department
 1 x BME280 Sensor to be sourced by myself 
 1 x MQ135 Sensor to be sourced by myself  
 
-# Open Source Projects Used (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#open-source-projects-used)
+# [Open Source Projects Used] (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#open-source-projects-used)
 * [BME280 Driver](https://github.com/boschsensortec/BME280_driver)
 * [MQ135 Driver](https://github.com/rubfi/MQ135/tree/master)
 * [Blog page on interfacing MQ135 sensor with RPi using MCP3008](https://www.hackster.io/kutluhan-aktar/raspberry-pi-adjustable-air-quality-detector-running-on-gui-b7fb75)
 * [RPi projects page on interfacing BME280 sensor with RPi](https://projects.raspberrypi.org/en/projects/build-your-own-weather-station/2)
 
-# Previously Discussed Content(https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#previously-discussed-content)
+# [Previously Discussed Content](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#previously-discussed-content)
 
-# New Content (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#new-content)
+# [New Content] (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#new-content)
 
-# Shared Material (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#shared-material)
+# [Shared Material] (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#shared-material)
 
-# Source Code Organization (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#source-code-organization)
+# [Source Code Organization] (https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#source-code-organization)
 
 
 
