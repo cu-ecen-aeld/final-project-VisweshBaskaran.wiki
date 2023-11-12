@@ -27,9 +27,9 @@ Buildroot will be the build system used for this project.
 
 # [Hardware Platform](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#hardware-platform)
 
-1 x Rasberry PI 3 to be procured from the department
-1 x BME280 Sensor to be sourced by myself 
-1 x MQ135 Sensor to be sourced by myself  
+* 1 x Rasberry PI 3 to be procured from the department
+* 1 x BME280 Sensor to be sourced by myself 
+* 1 x MQ135 Sensor to be sourced by myself  
 
 # [Open Source Projects Used](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#open-source-projects-used)
 * [BME280 Driver](https://github.com/boschsensortec/BME280_driver)
@@ -42,14 +42,14 @@ Buildroot will be the build system used for this project.
 [Socket communication](https://github.com/cu-ecen-aeld/assignments-3-and-later-VisweshBaskaran) from assignment 5
 
 # [New Content](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#new-content)
-Customizing Buildroot images for Raspberry Pi.
-Interfacing sensors.
-Communication using I2C and SPI protocols
+* Customizing Buildroot images for Raspberry Pi.
+* Interfacing sensors.
+* Communication using I2C and SPI protocols
 # [Shared Material](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#shared-material)
 Not Applicable
 # [Source Code Organization](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#source-code-organization)
-Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-buildroot-VisweshBaskaran)
-Application code for sensors will be hosted at [Application Code Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-sensors-VisweshBaskaran)
+* Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-buildroot-VisweshBaskaran)
+* Application code for sensors will be hosted at [Application Code Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-sensors-VisweshBaskaran)
 
 
 
