@@ -31,9 +31,9 @@ Buildroot will be the build system used for this project.
 1 x MQ135 Sensor to be sourced by myself  
 
 # Open Source Projects Used
-* [BME280 Driver](https://github.com/boschsensortec/BME280_driver
-* [MQ135 Driver](https://github.com/rubfi/MQ135/tree/master
-* [Blog page on interfacing MQ135 with RPi using MCP3008](https://www.hackster.io/kutluhan-aktar/raspberry-pi-adjustable-air-quality-detector-running-on-gui-b7fb75))
+* [BME280 Driver](https://github.com/boschsensortec/BME280_driver)
+* [MQ135 Driver](https://github.com/rubfi/MQ135/tree/master)
+* [Blog page on interfacing MQ135 with RPi using MCP3008](https://www.hackster.io/kutluhan-aktar/raspberry-pi-adjustable-air-quality-detector-running-on-gui-b7fb75)
 # Previously Discussed Content
 
 # New Content
