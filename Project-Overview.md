@@ -19,6 +19,7 @@ By developing a Raspberry Pi-based prototype I aim to achieve key learning objec
 * Socket Communication: Implement real-time Socket communication between the Raspberry Pi and a host machine. 
 
 # [Block-Diagram](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#block-diagram)
+![image](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/assets/123561860/c92e2788-bede-4fdd-a5f5-4165d40c17f1)
 
 
 # [Targeted Build System](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#targeted-build-system)
