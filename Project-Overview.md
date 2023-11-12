@@ -38,13 +38,18 @@ Buildroot will be the build system used for this project.
 * [RPi projects page on interfacing BME280 sensor with RPi](https://projects.raspberrypi.org/en/projects/build-your-own-weather-station/2)
 
 # [Previously Discussed Content](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#previously-discussed-content)
+[Buildroot setup](https://github.com/cu-ecen-aeld/assignment-4-VisweshBaskaran) from assignment 4
+[Socket communication](https://github.com/cu-ecen-aeld/assignments-3-and-later-VisweshBaskaran) from assignment 5
 
 # [New Content](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#new-content)
-
+Customizing Buildroot images for Raspberry Pi.
+Interfacing sensors.
+Communication using I2C and SPI protocols
 # [Shared Material](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#shared-material)
-
+Not Applicable
 # [Source Code Organization](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#source-code-organization)
-
+Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-buildroot-VisweshBaskaran)
+Application code for sensors will be hosted at [Application Code Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-sensors-VisweshBaskaran)
 
 
 
