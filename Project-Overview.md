@@ -50,7 +50,7 @@ Buildroot will be the build system used for this project.
 Not Applicable
 # [Source Code Organization](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#source-code-organization)
 * Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-buildroot-VisweshBaskaran)
-* Application code for sensors will be hosted at [Application Code Repository][(https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-sensors-VisweshBaskaran](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-Application-VisweshBaskaran)
+* Application code for sensors will be hosted at [Application Code Repository](https://github.com/VisweshBaskaran/CU-ECEN5713-FinalProject-Application-VisweshBaskaran)
 
 # [Schedule Page](https://github.com/cu-ecen-aeld/final-project-VisweshBaskaran/wiki/Project-Overview#schedule-page)
 
